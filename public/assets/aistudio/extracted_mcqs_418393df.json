@@ -1,0 +1,186 @@
+[
+  {
+    "qtext": "The 'circle of illumination' refers to the",
+    "options": [
+      {
+        "key": "A",
+        "text": "line dividing the day half of the Earth from the night half"
+      },
+      {
+        "key": "B",
+        "text": "Equator, which divides the Earth into two equal hemispheres"
+      },
+      {
+        "key": "C",
+        "text": "Arctic Circle, beyond which there is continuous daylight in summer"
+      },
+      {
+        "key": "D",
+        "text": "path traced by the Earth as it moves around the Sun"
+      }
+    ],
+    "ans": "A",
+    "explanation": "Because the Earth is a sphere, only half of it faces the Sun at any time. The boundary between the lit half and the dark half is the circle of illumination. As the Earth rotates, places move across this circle, producing day and night. NCERT Class VI uses this term in the chapter on the motions of the Earth."
+  },
+  {
+    "qtext": "Consider the following statements:1. The inner planets, Mercury, Venus, Earth and Mars, are made up mainly of rock and metal and are denser than the outer planets.2. The asteroid belt lies between the orbits of Mars and Jupiter.Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "ans": "C",
+    "explanation": "Both statements are correct. The four inner (terrestrial) planets are small, rocky and dense, while the four outer Jovian planets (Jupiter, Saturn, Uranus, Neptune) are giant planets made largely of gases and ices, with low density. The asteroid belt, a zone of numerous rocky bodies, lies between Mars and Jupiter and separates the two groups."
+  },
+  {
+    "qtext": "Consider the following phenomena:1. Occurrence of day and night2. Deflection of winds and ocean currents3. Change of seasons4. Difference in local time between places on different meridiansHow many of the above are consequences of the Earth's rotation on its axis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Only one"
+      },
+      {
+        "key": "B",
+        "text": "Only two"
+      },
+      {
+        "key": "C",
+        "text": "Only three"
+      },
+      {
+        "key": "D",
+        "text": "All four"
+      }
+    ],
+    "ans": "C",
+    "explanation": "Three phenomena (1, 2 and 4) result from rotation. Rotation brings places alternately into the lit and dark halves, causing day and night; it produces the Coriolis effect, which deflects winds and currents; and because places on different meridians face the Sun at different moments, local times differ. The change of seasons results from revolution around the Sun with a tilted axis, not from rotation."
+  },
+  {
+    "qtext": "Consider the following statements: Statement-I: The Earth's equatorial diameter is greater than its polar diameter. Statement-II: The centrifugal effect of the Earth's rotation is greatest at the Equator.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I"
+      },
+      {
+        "key": "B",
+        "text": "Both Statement-I and Statement-II are correct, but Statement-II is not the correct explanation for Statement-I"
+      },
+      {
+        "key": "C",
+        "text": "Statement-I is correct, but Statement-II is incorrect"
+      },
+      {
+        "key": "D",
+        "text": "Statement-I is incorrect, but Statement-II is correct"
+      }
+    ],
+    "ans": "A",
+    "explanation": "Both statements are correct and Statement-II explains Statement-I. The Earth is not a perfect sphere but a geoid, slightly flattened at the poles and bulging at the Equator: the equatorial diameter (about 12,756 km) exceeds the polar diameter by about 43 km. Points on the Equator are farthest from the axis and move fastest (about 1,670 km/h), so the centrifugal effect of rotation is greatest there and zero at the poles; over geological time this produced the equatorial bulge."
+  },
+  {
+    "qtext": "Consider the following statements:1. The Earth is nearest to the Sun (perihelion) in early January.2. The Earth is farthest from the Sun (aphelion) in early July.3. The seasons on the Earth are caused mainly by the changing distance between the Earth and the Sun.Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "ans": "B",
+    "explanation": "Statements 1 and 2 are correct. The Earth's orbit is slightly elliptical: it reaches perihelion (about 147 million km) around 3 January and aphelion (about 152 million km) around 4 July. The difference is small, and the Earth is actually nearest the Sun during the northern winter. Seasons are caused by the tilt of the Earth's axis as it revolves, which changes the angle of the Sun's rays and the length of day."
+  },
+  {
+    "qtext": "Consider the following statements about the planet Venus:1. It rotates on its axis from east to west, the opposite direction to most planets.2. It takes longer to complete one rotation on its axis than to complete one revolution around the Sun.3. It has no natural satellite.Which of the statements given above are correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "ans": "D",
+    "explanation": "All three statements are correct. Venus shows retrograde rotation: it spins from east to west, so on Venus the Sun would rise in the west. Its rotation is extremely slow: one rotation takes about 243 Earth days, while one revolution around the Sun takes only about 225 Earth days, so its 'day' (sidereal rotation) is longer than its 'year'. Venus and Mercury are the only two planets with no moon."
+  },
+  {
+    "qtext": "Consider the following statements:1. Tidal friction caused mainly by the Moon is very gradually lengthening the Earth's day.2. When polar ice melts and the water spreads towards the Equator, the Earth's rotation slows slightly, lengthening the day.Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "ans": "C",
+    "explanation": "Both statements are correct. Tidal friction transfers angular momentum from the Earth's spin to the Moon's orbit, so the day lengthens by roughly 2 milliseconds per century and the Moon slowly recedes. When mass moves away from the axis, for example meltwater from polar ice spreading towards the Equator, the Earth's moment of inertia rises and, by conservation of angular momentum, its spin slows slightly, much as a skater slows by stretching out the arms. Recent studies link part of the measured change in day length to such ice melt."
+  },
+  {
+    "qtext": "The time taken by the Earth to rotate once relative to the distant stars (the sidereal day) is about 4 minutes shorter than the solar day of 24 hours. This is because",
+    "options": [
+      {
+        "key": "A",
+        "text": "the Earth's rotation slows down slightly every day"
+      },
+      {
+        "key": "B",
+        "text": "as the Earth moves along its orbit, it must turn about one degree more for the Sun to return to the same meridian"
+      },
+      {
+        "key": "C",
+        "text": "the Moon's gravitational pull holds back the Earth's rotation each day"
+      },
+      {
+        "key": "D",
+        "text": "atmospheric refraction makes the Sun appear on the meridian later"
+      }
+    ],
+    "ans": "B",
+    "explanation": "One rotation relative to the stars, the sidereal day, takes about 23 h 56 min. During that time the Earth also moves about 1° along its orbit (360° in about 365 days), so it must turn roughly one more degree before the Sun is again on the local meridian. One degree of rotation takes about 4 minutes, which makes the solar day 24 hours. The cause is the Earth's revolution, not any daily slowing."
+  }
+]

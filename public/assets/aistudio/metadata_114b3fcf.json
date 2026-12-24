@@ -1,0 +1,6 @@
+{
+  "name": "Earth & Its Motions — UPSC Geography Diagram Atlas",
+  "description": "Clean, detailed, landscape-oriented printable diagram plates covering Earth's rotation, revolution, axial tilt, seasons, Coriolis force, day length, and eclipses for UPSC preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

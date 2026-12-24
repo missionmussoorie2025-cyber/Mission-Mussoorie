@@ -1,0 +1,19 @@
+{
+	"appId": "com.missionmussoorie.upsc",
+	"appName": "Mission Mussoorie UPSC",
+	"webDir": "dist-native",
+	"server": {
+		"androidScheme": "https",
+		"allowNavigation": [
+			"ais-pre-ipeocdqyf7bcfvhh6su5u2-402944937076.asia-southeast1.run.app",
+			"*.run.app",
+			"*.firebaseapp.com",
+			"*.googleapis.com"
+		]
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}

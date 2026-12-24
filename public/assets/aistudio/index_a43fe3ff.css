@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --font-pen: "Patrick Hand", "Plus Jakarta Sans", cursive, sans-serif;
+
+    --canvas-outer: #f4f7fa;
+    --sheet-bg: #fcfbf7;
+    --sheet-border: #d5cfc1;
+    --ink-primary: #12233e;
+    --ink-secondary: #475569;
+    --ink-muted: #64748b;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--canvas-outer);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-pen {
+  font-family: var(--font-pen);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Landscape A4 Plate Sizing */
+.diagram-sheet {
+  aspect-ratio: 297 / 210;
+  background-color: var(--sheet-bg);
+  border: 1.5px solid #c9c2b2;
+  box-shadow:
+    0 2px 6px rgba(30, 41, 59, 0.06),
+    0 12px 32px -12px rgba(30, 41, 59, 0.14);
+}
+
+@page {
+  size: A4 landscape;
+  margin: 5mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  .diagram-page-wrapper {
+    width: 100% !important;
+    height: 198mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .diagram-page-wrapper:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+
+  .diagram-sheet {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    box-shadow: none !important;
+    border: 1px solid #d5cfc1 !important;
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mission Mussoorie UPSC</string>
+    <string name="title_activity_main">Mission Mussoorie UPSC</string>
+    <string name="package_name">com.missionmussoorie.upsc</string>
+    <string name="custom_url_scheme">com.missionmussoorie.upsc</string>
+</resources>

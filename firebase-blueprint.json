@@ -1,0 +1,94 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Aspirant user profile and preference settings.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Unique Firebase Authentication UID."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Display name of the aspirant."
+        },
+        "username": {
+          "type": "string",
+          "description": "Handle or call sign."
+        },
+        "aspirantId": {
+          "type": "string",
+          "description": "Custom aspirant badge or roll ID."
+        },
+        "email": {
+          "type": "string",
+          "description": "Aspirant email address."
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last profile update."
+        }
+      },
+      "required": ["userId"]
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Complete syllabus progress, topic revisions, mock scores, and study sessions.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Unique Firebase Authentication UID."
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last sync."
+        },
+        "x": {
+          "type": "object",
+          "description": "Completed topic flags map."
+        },
+        "d": {
+          "type": "object",
+          "description": "Completion dates map."
+        },
+        "r": {
+          "type": "object",
+          "description": "Topic revision timestamps list map."
+        },
+        "starred": {
+          "type": "object",
+          "description": "Starred topic flags map."
+        },
+        "notes": {
+          "type": "object",
+          "description": "Personal topic notes map."
+        },
+        "topicMinutes": {
+          "type": "object",
+          "description": "Time spent studying topics map."
+        },
+        "mockScores": {
+          "type": "object",
+          "description": "Attempted mock test performance records."
+        },
+        "studySessions": {
+          "type": "array",
+          "description": "Chronological study timer session entries."
+        }
+      },
+      "required": ["userId", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User profile document restricted to the authenticated owner."
+    },
+    "/users/{userId}/data/{docId}": {
+      "schema": "UserProgress",
+      "description": "User progress subcollection restricted to the authenticated owner."
+    }
+  }
+}

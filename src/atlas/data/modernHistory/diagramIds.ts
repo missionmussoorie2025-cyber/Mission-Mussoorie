@@ -1,0 +1,21 @@
+// All 133 High-Precision Cartographic, Architectural, Matrix & Chronological Diagram IDs for Modern Indian History
+export type ModernDiagramId =
+  | 'mod-1-1-a' | 'mod-1-1-b' | 'mod-1-2-a' | 'mod-1-2-b' | 'mod-1-3-a' | 'mod-1-3-b'
+  | 'mod-2-1-a' | 'mod-2-1-b' | 'mod-2-2-a' | 'mod-2-2-b' | 'mod-2-3-a' | 'mod-2-3-b'
+  | 'mod-3-1-a' | 'mod-3-1-b' | 'mod-3-2-a' | 'mod-3-2-b' | 'mod-3-3-a' | 'mod-3-3-b' | 'mod-3-4-a' | 'mod-3-4-b'
+  | 'mod-4-1-a' | 'mod-4-1-b' | 'mod-4-2-a' | 'mod-4-2-b' | 'mod-4-2-c' | 'mod-4-3-a' | 'mod-4-3-b' | 'mod-4-4-a' | 'mod-4-4-b'
+  | 'mod-5-1-a' | 'mod-5-1-b' | 'mod-5-2-a' | 'mod-5-2-b' | 'mod-5-3-a' | 'mod-5-3-b'
+  | 'mod-6-1-a' | 'mod-6-1-b' | 'mod-6-2-a' | 'mod-6-2-b' | 'mod-6-3-a' | 'mod-6-3-b'
+  | 'mod-7-1-a' | 'mod-7-1-b' | 'mod-7-2-a' | 'mod-7-2-b' | 'mod-7-3-a' | 'mod-7-3-b' | 'mod-7-4-a' | 'mod-7-4-b'
+  | 'mod-8-1-a' | 'mod-8-1-b' | 'mod-8-2-a' | 'mod-8-2-b' | 'mod-8-3-a' | 'mod-8-3-b'
+  | 'mod-9-1-a' | 'mod-9-1-b' | 'mod-9-2-a' | 'mod-9-2-b' | 'mod-9-3-a' | 'mod-9-3-b'
+  | 'mod-10-1-a' | 'mod-10-1-b' | 'mod-10-2-a' | 'mod-10-2-b' | 'mod-10-3-a' | 'mod-10-3-b'
+  | 'mod-11-1-a' | 'mod-11-1-b' | 'mod-11-2-a' | 'mod-11-2-b' | 'mod-11-3-a' | 'mod-11-3-b'
+  | 'mod-12-1-a' | 'mod-12-1-b' | 'mod-12-2-a' | 'mod-12-2-b' | 'mod-12-3-a' | 'mod-12-3-b'
+  | 'mod-13-1-a' | 'mod-13-1-b' | 'mod-13-2-a' | 'mod-13-2-b' | 'mod-13-3-a' | 'mod-13-3-b' | 'mod-13-4-a' | 'mod-13-4-b' | 'mod-13-5-a' | 'mod-13-5-b' | 'mod-13-6-a' | 'mod-13-6-b'
+  | 'mod-14-1-a' | 'mod-14-1-b' | 'mod-14-2-a' | 'mod-14-2-b' | 'mod-14-3-a' | 'mod-14-3-b'
+  | 'mod-15-1-a' | 'mod-15-1-b' | 'mod-15-2-a' | 'mod-15-2-b' | 'mod-15-3-a' | 'mod-15-3-b' | 'mod-15-4-a' | 'mod-15-4-b'
+  | 'mod-16-1-a' | 'mod-16-1-b' | 'mod-16-2-a' | 'mod-16-2-b' | 'mod-16-3-a' | 'mod-16-3-b'
+  | 'mod-17-1-a' | 'mod-17-1-b' | 'mod-17-2-a' | 'mod-17-2-b' | 'mod-17-3-a' | 'mod-17-3-b' | 'mod-17-4-a' | 'mod-17-4-b' | 'mod-17-5-a' | 'mod-17-5-b'
+  | 'mod-18-1-a' | 'mod-18-1-b' | 'mod-18-2-a' | 'mod-18-2-b' | 'mod-18-3-a' | 'mod-18-3-b' | 'mod-18-4-a' | 'mod-18-4-b'
+  | 'mod-19-1-a' | 'mod-19-1-b' | 'mod-19-2-a' | 'mod-19-2-b';
