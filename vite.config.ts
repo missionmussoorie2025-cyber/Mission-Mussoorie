@@ -8,6 +8,7 @@ export default defineConfig(() => {
   const isNativeBuild = process.env.NATIVE_BUILD === 'true';
 
   return {
+    base: '/Mission-Mussoorie/',
     plugins: [
       react(),
       tailwindcss(),
